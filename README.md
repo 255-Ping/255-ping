@@ -31,6 +31,7 @@ Java backend developer focused on modular, data-driven systems. I build scalable
 
 | Project | Stack | What it is |
 |---|---|---|
+| [Meshy](https://github.com/255-Ping/Meshy) | GDScript / Godot | Standalone Godot 4 app for building stylized low-poly modular props and structures — dockable UI, 3D viewport with selection gizmos, procedural texture generator, hierarchy, and GLB/OBJ/TRES export |
 | [RPGCORE](https://github.com/255-Ping/RPGCORE) | Java / Gradle | Modular Paper plugin suite that transforms a vanilla Minecraft server into a full RPG — custom items, stats, combat, skills, mobs, dungeons, and economies, all data-driven via YAML |
 | [Flashcards](https://github.com/255-Ping/Flashcards) | GDScript / Godot | Configurable flashcard app with per-student tracking, built-in scripting console, and real-time stats. Built for classroom use at WCS. |
 | [MiniOS](https://github.com/255-Ping/MiniOS) | GDScript / Godot | File manager UI built as a minimal OS shell — custom window manager, drag-and-drop, file ops |
