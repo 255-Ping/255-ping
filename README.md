@@ -1,6 +1,6 @@
 # 255Ping
 
-Java backend developer focused on modular, data-driven systems. I build scalable, configurable backend logic with clean, extensible architecture.
+Godot developer building modular, data-driven games and tools — from bullet-hell roguelites to standalone 3D asset editors. I focus on clean, extensible architecture and configurable systems, backed by a Java backend background.
 
 [![Resume](https://img.shields.io/badge/Resume-View%20PDF-4A90D9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/255-Ping/255-ping/blob/main/Brennan_Winans_Resume.pdf)
 
